@@ -2,81 +2,76 @@
 
 # Olá, eu sou o Murilo
 
-Estudante de Informática para Web no IFPR e futuro aluno de Engenharia de Software em 2027. Aprendo desenvolvimento web construindo projetos práticos, contribuições open source e aplicações que me ajudam a entender cada camada — do protótipo ao deploy.
+Estudante do Técnico em Informática para Internet no IFPR e aluno especial em Sistemas para Internet na UTFPR. Tenho matrícula confirmada em Análise e Desenvolvimento de Sistemas para 2027 e desenvolvo aplicações web full-stack, integrações com APIs e projetos de dados.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visitar-EA5A28?style=for-the-badge)](https://portifolio-murilosc.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-murilotecoteco-181717?style=for-the-badge&logo=github)](https://github.com/murilotecoteco)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Visitar-EA5A28?style=for-the-badge)](https://portifolio-murilosc.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-murilosouzac-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/murilosouzac/)
 [![Email](https://img.shields.io/badge/Email-Contato-EA4335?style=for-the-badge&logo=gmail)](mailto:candidomurilo809@gmail.com)
 
 </div>
 
----
+## Experiência atual
 
-## Tecnologias que estudo
+Na Maximus Tecidos, desenvolvi um painel interno em Node.js e MySQL para centralizar operações em marketplaces. Entre as funções disponíveis estão a publicação, edição, pausa e exclusão de anúncios, controle de estoque, atendimento via chat, respostas a perguntas e avaliações e acompanhamento de cliques, visitas e vendas.
 
-**Estudando atualmente:**
+Também implementei um servidor MCP integrado às APIs do Mercado Livre e de outros marketplaces. Via MCP, o Claude executa operações do painel e gera análises para apoiar a gestão de produtos, preços e vendas.
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+## Tecnologias
 
-**Já utilizei/pratiquei:**
+**Pratico em experiências e projetos**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
----
+**Em estudo**
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 
 ## Projetos em destaque
 
-### [MGMOTORS](https://github.com/murilotecoteco/MGMOTORS)
+### [Gym Membership Payments](https://github.com/murilotecoteco/gym-membership-payments)
 
-Marketplace web de veículos com autenticação, PostgreSQL, RLS, Storage privado, chat em tempo real, painel administrativo e deploy no Vercel.
-
-**Stack:** `HTML` `CSS` `JavaScript` `Supabase` `PostgreSQL` `Vercel`
-
-[Demo](https://mgmotorss.vercel.app/MG-INICIO/inicio.html)
-
----
-
-### [Academia com Pagamentos (Gym Membership Payments)](https://github.com/murilotecoteco/gym-membership-payments)
-
-Projeto prático de assinaturas para academias, com Stripe Checkout, webhooks, validação de pagamentos, testes automatizados e Supabase.
-
-**Stack:** `Node.js` `Express` `Stripe` `Supabase` `PostgreSQL`
+Demo de assinaturas para academias com Node.js, Express, Stripe e PostgreSQL. Inclui Checkout, Billing Portal, webhooks com validação de assinatura e idempotência e testes automatizados com Jest e Supertest.
 
 [Demo](https://academia-com-pagamentos.onrender.com/)
 
----
+### [Flight Monitoring Dashboard](https://github.com/SN-2026-MuriloSC/flight-monitoring-dashboard)
+
+Pipeline ETL em Python que coleta dados do SIROS/ANAC, deduplica registros e grava no Supabase PostgreSQL. O GitHub Actions executa quatro coletas diárias e uma importação mensal do histórico da ANAC.
+
+[Demo](https://sirosdashboard.vercel.app/)
 
 ### [Solar CME Monitor](https://github.com/murilotecoteco/cme-dashboard)
 
-Dashboard para monitoramento de ejeções de massa coronal usando a API DONKI da NASA e uma Edge Function do Supabase.
-
-**Stack:** `React` `JavaScript` `TypeScript` `Supabase` `NASA DONKI API`
+Painel em React para monitorar ejeções de massa coronal com dados da NASA DONKI, histórico persistido no PostgreSQL e uma Edge Function em TypeScript para consultar a API.
 
 [Demo](https://solar-cme-monitor.vercel.app/)
 
----
+### [Calendar](https://github.com/Tecnologia-da-Informacao-BR/Calendar)
 
-### [Task Manager](https://github.com/murilotecoteco/task-manager-nextjs-react)
+Contribuição open source no front-end de uma aplicação de agendamento. Atuação com Angular, TypeScript e Tailwind CSS em telas de autenticação, componentes reutilizáveis, navegação e validações.
 
-Aplicação de gerenciamento de tarefas com Next.js, React, TypeScript, persistência local, filtros, estatísticas e interface responsiva.
+### [MGMOTORS](https://github.com/murilotecoteco/MGMOTORS)
 
-**Stack:** `Next.js` `React` `TypeScript` `Tailwind CSS`
+Marketplace educacional de veículos com anúncios, filtros, autenticação, PostgreSQL com RLS, Storage privado, chat em tempo real e painel administrativo.
 
-[Demo](https://gerenciador-de-tarefas-one-pearl.vercel.app/)
+[Demo](https://mgmotorss.vercel.app/MG-INICIO/inicio.html)
 
----
+## Open source
 
-## Open Source
-
-Contribuo no frontend do projeto [Calendar](https://github.com/Tecnologia-da-Informacao-BR/Calendar), com **8 PRs mesclados** e foco em Angular, TypeScript e Tailwind CSS.
-
-Também acompanho o projeto acadêmico colaborativo [CME Watch](https://github.com/nasa-cme/Nasa-Cme-Dashboard), mantido pela organização NASA-CME.
-
-> As demos públicas são projetos educacionais. Dados, usuários e transações de demonstração estão documentados nos READMEs de cada projeto.
-
----
+Tenho **8 pull requests mesclados** no [Calendar](https://github.com/Tecnologia-da-Informacao-BR/Calendar), sendo **7 de código** no front-end e **1 de documentação**. As contribuições envolvem Angular, TypeScript, Tailwind CSS, Git e revisão de código em um projeto colaborativo.
 
 ## Contato
 
-**Email:** [candidomurilo809@gmail.com](mailto:candidomurilo809@gmail.com)  
-**GitHub:** [github.com/murilotecoteco](https://github.com/murilotecoteco)
+- [Portfólio](https://portifolio-murilosc.vercel.app/)
+- [LinkedIn](https://www.linkedin.com/in/murilosouzac/)
+- [candidomurilo809@gmail.com](mailto:candidomurilo809@gmail.com)
+
+> As demos públicas são projetos educacionais. Dados, usuários e transações de demonstração estão documentados nos READMEs de cada projeto.
