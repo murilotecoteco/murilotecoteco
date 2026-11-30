@@ -6,9 +6,9 @@
 
 **Full-stack developer** · Node.js, Python, React and REST APIs
 
-I build web dashboards, API integrations and MCP servers. Today I manage hundreds of marketplace listings with a dashboard I built at Maximus Tecidos.
+I build web dashboards, API integrations and MCP servers. Today I manage hundreds of marketplace listings with a dashboard I developed at Maximus Tecidos.
 
-![Open to internships](https://img.shields.io/badge/Open_to-internships-2EA44F?style=for-the-badge)
+![Available for internship](https://img.shields.io/badge/Available_for-internship-2EA44F?style=for-the-badge)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-EA5A28?style=for-the-badge)](https://portifolio-murilosc.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-murilosouzac-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/murilosouzac/)
@@ -18,20 +18,21 @@ I build web dashboards, API integrations and MCP servers. Today I manage hundred
 
 ## About me
 
-Student in the Technical Program in Internet Informatics at IFPR and special student in Internet Systems at UTFPR. My enrollment in Systems Analysis and Development (ADS) is confirmed for 2027. I'm looking for a full-stack development internship.
+I'm studying for a technical degree in Internet Informatics at IFPR and attending UTFPR as a special student in Internet Systems. My enrollment in Systems Analysis and Development (ADS) for 2027 is confirmed. I'm looking for a full-stack development internship.
 
 ## Current experience
 
-**Intern at Maximus Tecidos** (Sep 2026 – Present)
+**Intern at Maximus Tecidos** (Sep 2026 – present)
 
-- Built an internal dashboard with **Node.js and Python**, using **SQLite, PostgreSQL and Supabase**, that manages **hundreds of listings** across multiple marketplaces. Management used to require logging in to each platform separately. Now the team publishes, edits, pauses and deletes listings, controls inventory, answers customers through chat, replies to questions and reviews, and tracks clicks, visits and sales in one place.
-- Implemented an **MCP server** (Model Context Protocol) integrated with the Mercado Livre APIs and other marketplaces. Through MCP, Claude runs dashboard operations and generates analyses to support product, price and sales management.
+- Built an internal dashboard in **Node.js and Python**, with **SQLite**, that manages **hundreds of listings** across several marketplaces. Before, managing them meant logging in to each platform separately. Now the team can publish, edit, pause and delete listings, control inventory, answer customers through chat, reply to questions and reviews, and track clicks, visits and sales, all in one place.
+- Implemented an **MCP server** (Model Context Protocol) integrated with the Mercado Livre APIs and other marketplaces. Through MCP, Claude runs dashboard operations and generates analyses to support product, pricing and sales management.
 
 ## Technologies
 
 **Languages**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
@@ -42,6 +43,7 @@ Student in the Technical Program in Internet Informatics at IFPR and special stu
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 **Back-end**
@@ -70,29 +72,27 @@ Student in the Technical Program in Internet Informatics at IFPR and special stu
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-**Learning**
+**Currently learning**
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 
 ## Featured projects
 
 ### [Gym Membership Payments](https://github.com/murilotecoteco/gym-membership-payments)
 
-Gym subscription demo with Node.js, Express, Stripe and PostgreSQL. Includes Checkout, Billing Portal, webhooks with signature validation and idempotency, and automated tests with Jest and Supertest.
+Gym subscription demo built with Node.js, Express, Stripe and PostgreSQL. Includes Checkout, Billing Portal, webhooks with signature validation and idempotency, and automated tests with Jest and Supertest.
 
 [Demo](https://academia-com-pagamentos.onrender.com/)
 
 ### [Flight Monitoring Dashboard](https://github.com/SN-2026-MuriloSC/flight-monitoring-dashboard)
 
-Python ETL pipeline that collects SIROS/ANAC data, deduplicates records and stores them in Supabase PostgreSQL. GitHub Actions runs four daily collections and a monthly import of ANAC historical data.
+Python ETL pipeline that collects SIROS/ANAC data, deduplicates records and writes to Supabase PostgreSQL. GitHub Actions runs four daily collections and a monthly import of ANAC's historical data.
 
 [Demo](https://sirosdashboard.vercel.app/)
 
 ### [Solar CME Monitor](https://github.com/murilotecoteco/cme-dashboard)
 
-React dashboard to monitor coronal mass ejections with NASA DONKI data, history stored in PostgreSQL, and a TypeScript Edge Function to query the API.
+React dashboard for monitoring coronal mass ejections with NASA DONKI data, history stored in PostgreSQL, and a TypeScript Edge Function that queries the API.
 
 [Demo](https://solar-cme-monitor.vercel.app/)
 
@@ -104,9 +104,9 @@ Educational vehicle marketplace with listings, filters, authentication, PostgreS
 
 ## Open source
 
-I have **8 merged pull requests** on [Calendar](https://github.com/Tecnologia-da-Informacao-BR/Calendar): **7 code** PRs on the front-end and **1 documentation** PR. The project has dozens of contributors and a tech lead who reviews PRs with comments, fixes and improvement suggestions.
+I have **8 merged pull requests** in [Calendar](https://github.com/Tecnologia-da-Informacao-BR/Calendar): **7 code** PRs on the front-end and **1 documentation** PR. The project has dozens of contributors and a tech lead who reviews PRs with comments, fixes and improvement suggestions.
 
-My contributions involve Angular, TypeScript, Tailwind CSS, Git and Conventional Commits, covering sign-up, login and one-time-code (OTP) verification screens, reusable components, navigation and validations.
+My contributions involve Angular, TypeScript, Tailwind CSS, Git and Conventional Commits, across sign-up, login and verification code (OTP) screens, reusable components, navigation and validations.
 
 ## Contact
 
