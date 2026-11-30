@@ -24,7 +24,7 @@ Estudante do Técnico em Informática para Internet no IFPR e aluno especial em 
 
 **Estagiário na Maximus Tecidos** (set. 2026 – atual)
 
-- Desenvolvi um painel interno em **Node.js e Python**, com **SQLite, PostgreSQL e Supabase**, que gerencia **centenas de anúncios** em vários marketplaces. Antes, a gestão exigia entrar em cada plataforma separadamente. Agora a equipe publica, edita, pausa e exclui anúncios, controla o estoque, atende clientes pelo chat, responde perguntas e avaliações e acompanha cliques, visitas e vendas em um só lugar.
+- Desenvolvi um painel interno em **Node.js e Python**, com **SQLite**, que gerencia **centenas de anúncios** em vários marketplaces. Antes, a gestão exigia entrar em cada plataforma separadamente. Agora a equipe pode publicar, editar, pausar e excluir anúncios, controlar o estoque, atender clientes pelo chat, responder perguntas e avaliações e acompanhar cliques, visitas e vendas em um só lugar.
 - Implementei um **servidor MCP** (Model Context Protocol) integrado às APIs do Mercado Livre e de outros marketplaces. Via MCP, o Claude executa operações do painel e gera análises para apoiar a gestão de produtos, preços e vendas.
 
 ## Tecnologias
@@ -32,6 +32,7 @@ Estudante do Técnico em Informática para Internet no IFPR e aluno especial em 
 **Linguagens**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
@@ -42,6 +43,7 @@ Estudante do Técnico em Informática para Internet no IFPR e aluno especial em 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 **Back-end**
@@ -72,8 +74,6 @@ Estudante do Técnico em Informática para Internet no IFPR e aluno especial em 
 
 **Em aprendizado**
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 
 ## Projetos em destaque
